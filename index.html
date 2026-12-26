@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -30,7 +29,7 @@
         header h1 {
             font-size: 23px;
             font-weight: 600;
-            color: #ffffff;
+            color: white;
         }
 
         main {
@@ -40,48 +39,41 @@
         }
 
         .intro {
-            margin-bottom: 55px;
+            margin-bottom: 50px;
         }
 
         .intro h2 {
             font-size: 38px;
-            color: #ffffff;
-            margin-bottom: 12px;
-            font-weight: 600;
+            color: white;
+            margin-bottom: 10px;
         }
 
-        .intro p {
+        .intro p,
+        section p {
             color: #999;
-            font-size: 17px;
+            font-size: 15px;
         }
 
         section {
-            margin-bottom: 45px;
+            margin-bottom: 40px;
         }
 
         section h3 {
-            color: #ffffff;
+            color: white;
             font-size: 19px;
-            margin-bottom: 14px;
-            font-weight: 600;
+            margin-bottom: 12px;
         }
 
-        section p {
-            color: #aaa;
-            font-size: 15px;
-            max-width: 700px;
-        }
-
-        .projects {
+        .games {
             display: flex;
             flex-wrap: wrap;
-            gap: 12px;
+            gap: 10px;
         }
 
-        .project {
+        .game {
             border: 1px solid #303030;
-            padding: 15px 18px;
-            border-radius: 5px;
+            padding: 10px 16px;
+            border-radius: 4px;
             color: #ccc;
             font-size: 14px;
         }
@@ -102,16 +94,6 @@
             color: #666;
             font-size: 13px;
         }
-
-        @media (max-width: 600px) {
-            main {
-                margin-top: 45px;
-            }
-
-            .intro h2 {
-                font-size: 30px;
-            }
-        }
     </style>
 </head>
 
@@ -125,44 +107,39 @@
 
         <div class="intro">
             <h2>About Me</h2>
-            <p>Hello! I'm Rehan. Welcome to my personal website.</p>
+            <p>Hey, I'm Rehan. Welcome to my corner of the internet.</p>
         </div>
 
         <section>
-            <h3>Who I Am</h3>
+            <h3>A Little About Me</h3>
             <p>
-                I'm someone who enjoys technology, computers,
-                programming and experimenting with new ideas.
-                I like building things, learning how they work
-                and creating my own projects.
+                I enjoy technology, computers, gaming and discovering
+                interesting things online. I like exploring new ideas
+                and learning how things work.
             </p>
         </section>
 
         <section>
-            <h3>My Interests</h3>
-            <p>
-                Web development, HTML, CSS, JavaScript,
-                game development, computers and technology.
-            </p>
-        </section>
-
-        <section>
-            <h3>My Projects</h3>
-
-            <div class="projects">
-                <div class="project">Web Development</div>
-                <div class="project">RC AI A1109</div>
-                <div class="project">Geometry Dash Mods</div>
-                <div class="project">Bytebeat Music</div>
+            <h3>Games I Play</h3>
+            <div class="games">
+                <div class="game">Geometry Dash</div>
+                <div class="game">Blooket</div>
+                <div class="game">Mario Kart</div>
             </div>
+        </section>
+
+        <section>
+            <h3>Interests</h3>
+            <p>
+                Gaming, computers, technology, music and the internet.
+            </p>
         </section>
 
         <section>
             <h3>Find Me</h3>
             <p>
                 GitHub:
-                <a href="https://github.com/rehanabdullah1"
-                   target="_blank">
+                <a href="https://github.com/rehanabdullah1" target="_blank" rel="noopener noreferrer">
                     github.com/rehanabdullah1
                 </a>
             </p>
@@ -176,4 +153,3 @@
 
 </body>
 </html>
-```
